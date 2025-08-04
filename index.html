@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijkstra's Algorithm Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="main-title">Dijkstra's Algorithm Calculator</h1>
+            <p class="subtitle">Discovering Optimal Routes Through Nodes Using Dijkstra's Method</p>
+        </header>
+
+        <!-- Main Content Card -->
+        <main class="main-card">
+            <!-- Left Section - Input Fields -->
+            <section class="input-section">
+                <h2 class="section-title">Select Path</h2>
+                
+                <div class="input-group">
+                    <label for="fromNode">From Node</label>
+                    <div class="dropdown-container">
+                        <select id="fromNode" class="dropdown">
+                            <option value="" disabled selected>Select</option>
+                            <option value="A">A</option>
+                            <option value="B">B</option>
+                            <option value="C">C</option>
+                            <option value="D">D</option>
+                            <option value="E">E</option>
+                            <option value="F">F</option>
+                            <option value="G">G</option>
+                        </select>
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="toNode">To Node</label>
+                    <div class="dropdown-container">
+                        <select id="toNode" class="dropdown">
+                            <option value="" disabled selected>Select</option>
+                            <option value="A">A</option>
+                            <option value="B">B</option>
+                            <option value="C">C</option>
+                            <option value="D">D</option>
+                            <option value="E">E</option>
+                            <option value="F">F</option>
+                            <option value="G">G</option>
+                        </select>
+                        <i class="fas fa-chevron-down dropdown-icon"></i>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button id="clearBtn" class="btn btn-clear">
+                        <!-- <i class="fas fa-eraser"></i> -->
+                        Clear
+                    </button>
+                    <button id="calculateBtn" class="btn btn-calculate">
+                        Calculate
+                        <i class="fas fa-calculator"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Right Section - Dynamic Content -->
+            <section class="right-section">
+                <!-- Initial State: SVG Illustration -->
+                <div id="illustrationSection" class="illustration-section">
+                    <div class="svg-container">
+                        <img src="sideImage.svg" alt="side-image" class="graph-image">
+                    </div>
+                </div>
+
+                <!-- Result State: Results (Hidden initially) -->
+                <div id="resultSection" class="result-section hidden">
+                    <h2 class="section-title">Result</h2>
+                    <div id="resultContent" class="result-content">
+                        <!-- Results will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
